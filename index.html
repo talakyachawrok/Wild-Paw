@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wild-Paw — Unleash Your Inner Predator</title>
+  <meta name="description" content="Wild-Paw: premium shoes built for power, speed, and dominance. Explore our jungle-inspired collection of running, trekking, streetwear, and adventure footwear." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== JUNGLE BACKGROUND LAYERS ========== -->
+  <div id="jungle-bg"></div>
+  <div id="fog-layer"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Wild-Cat Silhouette -->
+  <div id="wild-cat">
+    <div class="panther-body"></div>
+    <div class="panther-eyes">
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="paw-icon">🐾</span> WILD-PAW
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#featured">Collection</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#newsletter">Contact</a></li>
+      </ul>
+
+      <div style="display:flex;align-items:center;gap:1.2rem;">
+        <button class="nav-cart" id="cart-toggle" aria-label="Shopping Cart">
+          🛒 <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#featured">Collection</a>
+    <a href="#categories">Categories</a>
+    <a href="#about">About</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#newsletter">Contact</a>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-tag">New Season 2026</span>
+        <h1 class="hero-title">
+          <span>Unleash </span>
+          <span>Your Inner </span>
+          <span class="highlight">Predator</span>
+        </h1>
+        <p class="hero-desc">
+          Born from the wild. Engineered for dominance. Wild-Paw shoes are crafted
+          for those who move with power, speed, and fearless precision.
+        </p>
+        <a href="#featured" class="btn-primary">
+          Explore Collection <span>→</span>
+        </a>
+      </div>
+      <div class="hero-image">
+        <img src="images/shoe-hero.png" alt="Wild-Paw Signature Shoe" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED SHOES ========== -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <h2 class="section-title reveal">Featured Collection</h2>
+      <p class="section-subtitle reveal">Hand-picked predator-class footwear — engineered to dominate every terrain.</p>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card reveal">
+          <div class="product-img">
+            <span class="product-badge">New</span>
+            <img src="images/shoe-1.png" alt="Shadow Runner X" />
+          </div>
+          <div class="product-info">
+            <p class="product-category">Running</p>
+            <h3 class="product-name">Shadow Runner X</h3>
+            <p class="product-price">$189 <span class="old-price">$229</span></p>
+            <button class="btn-add-cart" data-name="Shadow Runner X">
+              Add to Cart
+              <span class="cart-added">✓ Added</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card reveal">
+          <div class="product-img">
+            <span class="product-badge">Hot</span>
+            <img src="images/shoe-2.png" alt="Jungle Trek Pro" />
+          </div>
+          <div class="product-info">
+            <p class="product-category">Trekking</p>
+            <h3 class="product-name">Jungle Trek Pro</h3>
+            <p class="product-price">$219</p>
+            <button class="btn-add-cart" data-name="Jungle Trek Pro">
+              Add to Cart
+              <span class="cart-added">✓ Added</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card reveal">
+          <div class="product-img">
+            <img src="images/shoe-3.png" alt="Urban Panther" />
+          </div>
+          <div class="product-info">
+            <p class="product-category">Streetwear</p>
+            <h3 class="product-name">Urban Panther</h3>
+            <p class="product-price">$165 <span class="old-price">$199</span></p>
+            <button class="btn-add-cart" data-name="Urban Panther">
+              Add to Cart
+              <span class="cart-added">✓ Added</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card reveal">
+          <div class="product-img">
+            <span class="product-badge">Limited</span>
+            <img src="images/shoe-4.png" alt="Terrain Fang" />
+          </div>
+          <div class="product-info">
+            <p class="product-category">Adventure</p>
+            <h3 class="product-name">Terrain Fang</h3>
+            <p class="product-price">$245</p>
+            <button class="btn-add-cart" data-name="Terrain Fang">
+              Add to Cart
+              <span class="cart-added">✓ Added</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CATEGORIES ========== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <h2 class="section-title reveal">Shop by Category</h2>
+      <p class="section-subtitle reveal">Find the perfect shoe for your terrain.</p>
+
+      <div class="categories-grid">
+        <!-- Running -->
+        <div class="category-card reveal" style="background: linear-gradient(135deg, #0d3320, #1a5c3a);">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:.3;">🏃</div>
+          <div class="category-overlay">
+            <h3 class="category-name">Running</h3>
+            <p class="category-count">12 Products</p>
+          </div>
+        </div>
+
+        <!-- Trekking -->
+        <div class="category-card reveal" style="background: linear-gradient(135deg, #1a2a1a, #2d4a2d);">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:.3;">⛰️</div>
+          <div class="category-overlay">
+            <h3 class="category-name">Trekking</h3>
+            <p class="category-count">9 Products</p>
+          </div>
+        </div>
+
+        <!-- Streetwear -->
+        <div class="category-card reveal" style="background: linear-gradient(135deg, #151515, #2a2a2a);">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:.3;">🔥</div>
+          <div class="category-overlay">
+            <h3 class="category-name">Streetwear</h3>
+            <p class="category-count">15 Products</p>
+          </div>
+        </div>
+
+        <!-- Adventure -->
+        <div class="category-card reveal" style="background: linear-gradient(135deg, #2a1f1f, #3d2e2e);">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:.3;">🌿</div>
+          <div class="category-overlay">
+            <h3 class="category-name">Adventure</h3>
+            <p class="category-count">8 Products</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal" style="height:420px;background:linear-gradient(135deg,#0d3320,#1a1a1a);display:flex;align-items:center;justify-content:center;border-radius:14px;">
+          <!-- Decorative SVG panther -->
+          <svg viewBox="0 0 200 200" width="200" style="opacity:.2;">
+            <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" font-size="120" fill="#39FF14">🐾</text>
+          </svg>
+        </div>
+        <div class="about-text reveal">
+          <p class="tagline">The Wild-Paw Story</p>
+          <h2>Born From The Wild</h2>
+          <p>
+            Deep in the untamed jungle, predators move with silent precision and explosive power.
+            Wild-Paw was forged from that same primal energy — shoes designed not just for performance,
+            but for dominance.
+          </p>
+          <p>
+            Every pair carries the DNA of the wild: aggressive grip, lightweight agility,
+            and an untamed spirit that refuses to be caged. We don't follow trails — we carve them.
+          </p>
+
+          <div class="brand-values">
+            <div class="brand-value">
+              <div class="icon">⚡</div>
+              <span>Power</span>
+            </div>
+            <div class="brand-value">
+              <div class="icon">💨</div>
+              <span>Speed</span>
+            </div>
+            <div class="brand-value">
+              <div class="icon">🛡️</div>
+              <span>Survival</span>
+            </div>
+            <div class="brand-value">
+              <div class="icon">👑</div>
+              <span>Dominance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title reveal">What Predators Say</h2>
+      <p class="section-subtitle reveal">Real reviews from those who move with purpose.</p>
+
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track" id="testimonials-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"These shoes feel like they were built for hunting. The grip on rough terrain is insane — I've never felt more connected to the ground."</p>
+            <div class="testimonial-author">
+              <span class="name">Alex Rivera</span>
+              <span class="role">Trail Runner</span>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Wild-Paw turned heads at every corner. The streetwear line is aggressive, stylish, and premium. Exactly what I was looking for."</p>
+            <div class="testimonial-author">
+              <span class="name">Jordan Chen</span>
+              <span class="role">Streetwear Enthusiast</span>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Took the Trek Pro through 3 months of Himalayan trails. Still going strong — these shoes are built like tanks but light as a feather."</p>
+            <div class="testimonial-author">
+              <span class="name">Priya Sharma</span>
+              <span class="role">Mountain Explorer</span>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"The design philosophy behind Wild-Paw is unmatched. You can feel the craftsmanship in every step. These are not shoes — they're weapons."</p>
+            <div class="testimonial-author">
+              <span class="name">Marcus Flynn</span>
+              <span class="role">Fitness Coach</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-dots" id="slider-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-box reveal">
+        <h2>Join the Pack</h2>
+        <p>Get exclusive drops, wild offers, and early access to new collections.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email" required aria-label="Email address" />
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="paw-icon">🐾</span> WILD-PAW
+          </a>
+          <p>Born from the wild. Engineered for dominance. Move like a predator, live untamed.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">Running</a></li>
+            <li><a href="#">Trekking</a></li>
+            <li><a href="#">Streetwear</a></li>
+            <li><a href="#">Adventure</a></li>
+            <li><a href="#">New Arrivals</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Wild-Paw. All rights reserved. | Move Like a Predator.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
